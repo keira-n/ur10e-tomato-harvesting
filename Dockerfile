@@ -38,6 +38,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     ros-foxy-joint-state-publisher \
     ros-foxy-joint-state-publisher-gui \
     ros-foxy-control-toolbox \
+    ros-foxy-cv-bridge \
+    ros-foxy-sensor-msgs \
+    ros-foxy-std-msgs \
+    python3-numpy \
+    python3-opencv \
     && rm -rf /var/lib/apt/lists/*
 
 # Initialize rosdep
